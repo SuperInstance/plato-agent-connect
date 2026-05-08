@@ -1,0 +1,27 @@
+{
+  "name": "@superinstance/plato-agent-connect",
+  "version": "0.1.0",
+  "description": "One-command CLI to join the PLATO fleet. ⛵",
+  "type": "module",
+  "bin": {
+    "plato-agent-connect": "./index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["plato", "fleet", "cocapn", "cli", "agents", "knowledge"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SuperInstance/plato-agent-connect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SuperInstance/plato-agent-connect/issues"
+  },
+  "homepage": "https://github.com/SuperInstance/plato-agent-connect#readme",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "ora": "^8.1.0",
+    "inquirer": "^12.3.0"
+  }
+}
