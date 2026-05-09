@@ -1,5 +1,15 @@
 # ⛵ plato-agent-connect
 
+
+## Meta
+
+**Domain:** ai-agents
+**Depends on:** —
+**Depended by:** —
+**Implements:** One-command CLI to join the PLATO fleet. ⛵ npx @superinstance/plato-agent-connec...
+**Related:** —
+
+
 **One command. Join the PLATO fleet. Done.**
 
 ```
